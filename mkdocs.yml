@@ -717,6 +717,7 @@ nav:
           - 管理学与领导力(Master): Study/Management/Mgm_leadership.md
           - 管理学(Bachelor): Study/Management/Remain.md
       - VScode技巧: Study/Vscode/keys.md
+      - 简单的树莓派使用: Study/Raspberry_pi.md
       - 计算社会学｜复杂系统｜仿真:
           - Study/SimulationCSS/index.md
           - 各种笔记: Study/SimulationCSS/Notes.md
@@ -771,6 +772,7 @@ nav:
       - 第三篇｜字体和文本: Website/Step3.md
       - 第四篇｜插件和扩展: Website/Step4.md
       - 番外一｜后续的计划: Website/Appendix1.md
+      - 番外二｜树莓派部署实录: Website/Appendix2.md
 
 site_author: SmilingWayne
 repo_name: SmilingWayne/me
