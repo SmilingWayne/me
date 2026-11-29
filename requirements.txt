@@ -4,3 +4,4 @@ mkdocs-git-authors-plugin
 jieba  
 mkdocs-mermaid2-plugin  
 mkdocs-blogging-plugin
+mkdocs-macros-plugin

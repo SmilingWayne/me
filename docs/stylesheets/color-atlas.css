@@ -1,0 +1,713 @@
+/* ==========================================================================
+   Color atlas — Arts/Color_collections_1.md
+   Scoped to .color-atlas; nothing here leaks into other pages.
+   ========================================================================== */
+
+.md-typeset .color-atlas {
+  --ca-border: var(--md-default-fg-color--lightest);
+  --ca-muted: var(--md-default-fg-color--light);
+  --ca-faint: var(--md-default-fg-color--lighter);
+  --ca-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+/* ---- intro ---------------------------------------------------------------- */
+
+.color-atlas .ca-intro {
+  margin: 1.15rem 0 0;
+}
+
+.color-atlas .ca-strip {
+  display: flex;
+  height: 2.15rem;
+  margin: 0 0 1.15rem;
+  overflow: hidden;
+  border-radius: 0.55rem;
+  box-shadow:
+    inset 0 0 0 1px rgba(0, 0, 0, 0.08),
+    0 0.2rem 0.8rem rgba(0, 0, 0, 0.07);
+}
+
+[data-md-color-scheme="slate"] .color-atlas .ca-strip {
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.1),
+    0 0.2rem 0.9rem rgba(0, 0, 0, 0.28);
+}
+
+.color-atlas .ca-strip i {
+  flex: 1 1 0;
+  min-width: 1px;
+}
+
+.color-atlas .ca-lead {
+  max-width: 48rem;
+  margin: 0 0 1rem;
+  color: var(--ca-muted);
+  font-size: 0.86rem;
+  line-height: 1.85;
+}
+
+.color-atlas .ca-lead strong {
+  color: var(--md-default-fg-color);
+  font-weight: 700;
+}
+
+.color-atlas .ca-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 1.1rem;
+  align-items: center;
+  margin: 0 0 0.35rem;
+  color: var(--ca-muted);
+  font-size: 0.68rem;
+  letter-spacing: 0.02em;
+}
+
+.color-atlas .ca-legend > span {
+  display: inline-flex;
+  gap: 0.38rem;
+  align-items: center;
+}
+
+.color-atlas .ca-legend b {
+  color: var(--md-default-fg-color);
+  font-family: var(--ca-mono);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.color-atlas .ca-legend-chip {
+  display: inline-block;
+  width: 1.35rem;
+  height: 0.8rem;
+  border-radius: 0.16rem;
+  background: linear-gradient(90deg, #d7003a, #f7d94c, #00896c, #1f3a93, #6a4c9c);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.1);
+}
+
+.color-atlas .ca-legend-ann {
+  display: inline-grid;
+  width: 1.05rem;
+  height: 1.05rem;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--md-default-fg-color--lighter);
+  color: var(--md-default-bg-color);
+  font-family: var(--ca-mono);
+  font-size: 0.53rem;
+  font-weight: 700;
+}
+
+/* ---- family jump nav ------------------------------------------------------ */
+
+.color-atlas .ca-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  align-items: center;
+  margin: 1.15rem 0 0.6rem;
+}
+
+.color-atlas .ca-jump-label {
+  margin-right: 0.15rem;
+  color: var(--ca-faint);
+  font-family: var(--ca-mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.14em;
+}
+
+.color-atlas .ca-jump a {
+  display: inline-flex;
+  gap: 0.42rem;
+  align-items: center;
+  padding: 0.34rem 0.68rem;
+  border: 1px solid var(--ca-border);
+  border-radius: 99rem;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  font-size: 0.7rem;
+  text-decoration: none;
+  transition: border-color 150ms, transform 150ms, background-color 150ms;
+}
+
+.color-atlas .ca-jump a:hover {
+  border-color: var(--md-accent-fg-color);
+  background: color-mix(in srgb, var(--md-accent-fg-color) 5%, var(--md-default-bg-color));
+  transform: translateY(-1px);
+}
+
+.color-atlas .ca-jump i {
+  display: inline-block;
+  width: 0.48rem;
+  height: 0.48rem;
+  border-radius: 50%;
+  background: var(--dot, var(--md-default-fg-color));
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--dot, var(--md-default-fg-color)) 13%, transparent);
+}
+
+.color-atlas .ca-jump .ca-dot--named {
+  background: conic-gradient(#ff2800, #f4c300, #009a44, #0abab5, #1f3a93, #6a4c9c, #ff2800);
+}
+
+.color-atlas .ca-jump small {
+  color: var(--ca-faint);
+  font-family: var(--ca-mono);
+  font-size: 0.56rem;
+}
+
+/* ---- family headings ------------------------------------------------------ */
+
+.md-typeset .color-atlas .ca-h3 {
+  position: relative;
+  margin: 2.8rem 0 0;
+  padding-left: 0.15rem;
+  border-bottom: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.md-typeset .color-atlas .ca-h3::before {
+  content: attr(data-index);
+  display: inline-block;
+  margin-right: 0.5rem;
+  color: color-mix(in srgb, var(--accent, var(--md-default-fg-color)) 34%, transparent);
+  font-family: var(--ca-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  vertical-align: 0.48em;
+}
+
+.md-typeset .color-atlas .ca-h3 .headerlink {
+  margin-left: 0.35rem;
+  color: var(--ca-faint);
+  font-size: 0.62em;
+  opacity: 0;
+  transition: opacity 150ms;
+}
+
+.md-typeset .color-atlas .ca-h3:hover .headerlink {
+  opacity: 0.55;
+}
+
+.md-typeset .color-atlas .ca-h3::after {
+  content: "";
+  display: block;
+  width: 2.1rem;
+  height: 0.18rem;
+  margin-top: 0.55rem;
+  border-radius: 99rem;
+  background: var(--accent, var(--md-default-fg-color));
+}
+
+.color-atlas .ca-h3--red { --accent: #d7003a; }
+.color-atlas .ca-h3--yellow { --accent: #e6b422; }
+.color-atlas .ca-h3--green { --accent: #2e7d5b; }
+.color-atlas .ca-h3--blue { --accent: #1f4e79; }
+.color-atlas .ca-h3--purple { --accent: #6a4c9c; }
+.color-atlas .ca-h3--brown { --accent: #8b5a2b; }
+.color-atlas .ca-h3--mono { --accent: #4a4a4a; }
+.color-atlas .ca-h3--named { --accent: #a67c00; }
+
+.color-atlas .ca-family-bar {
+  display: flex;
+  gap: 0.8rem;
+  align-items: center;
+  margin: 0.7rem 0 0.35rem;
+}
+
+.color-atlas .ca-family-en {
+  color: var(--ca-faint);
+  font-family: var(--ca-mono);
+  font-size: 0.57rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+}
+
+.color-atlas .ca-family-line {
+  flex: 1 1 auto;
+  height: 1px;
+  background: linear-gradient(90deg, var(--ca-border), transparent);
+}
+
+.color-atlas .ca-family-count {
+  color: var(--ca-faint);
+  font-family: var(--ca-mono);
+  font-size: 0.59rem;
+  letter-spacing: 0.08em;
+}
+
+.color-atlas .ca-spectrum {
+  height: 0.28rem;
+  margin: 0 0 0.85rem;
+  border-radius: 99rem;
+  background: var(--spectrum);
+  opacity: 0.85;
+}
+
+/* ---- table ---------------------------------------------------------------- */
+
+.color-atlas .ca-table {
+  width: 100%;
+  margin: 0 0 1.8rem;
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+  font-size: 0.78rem;
+}
+
+.color-atlas .ca-table th {
+  padding: 0.55rem 0.8rem;
+  border-bottom: 1px solid var(--ca-border);
+  color: var(--ca-muted);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-align: left;
+  vertical-align: bottom;
+}
+
+.color-atlas .ca-table th span {
+  display: block;
+  margin-top: 0.16rem;
+  color: var(--ca-faint);
+  font-family: var(--ca-mono);
+  font-size: 0.48rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+}
+
+.color-atlas .ca-table th:nth-child(3),
+.color-atlas .ca-table td.ca-swatch {
+  text-align: center;
+}
+
+.color-atlas .ca-table tr {
+  transition: background-color 140ms ease;
+}
+
+.color-atlas .ca-table tbody tr:hover {
+  background: color-mix(in srgb, var(--md-default-fg-color) 3.2%, transparent);
+}
+
+.color-atlas .ca-table td {
+  height: 4.05rem;
+  padding: 0.62rem 0.8rem;
+  border-bottom: 1px solid var(--ca-border);
+  vertical-align: middle;
+}
+
+.color-atlas .ca-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+/* name */
+.color-atlas .ca-name-cn {
+  display: block;
+  color: var(--md-default-fg-color);
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.025em;
+  line-height: 1.35;
+}
+
+.color-atlas .ca-name-jp {
+  display: block;
+  margin-top: 0.18rem;
+  color: var(--ca-muted);
+  font-size: 0.61rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  line-height: 1.45;
+}
+
+.color-atlas .ca-name-jp i {
+  font-style: normal;
+}
+
+.color-atlas .ca-name-jp .ca-sep {
+  margin: 0 0.32em;
+  opacity: 0.55;
+}
+
+/* summary + annotation marker */
+.color-atlas .ca-desc {
+  line-height: 1.65;
+}
+
+.color-atlas .ca-desc .annotate {
+  display: flex;
+  gap: 0.05rem;
+  align-items: flex-start;
+}
+
+.color-atlas .ca-sum {
+  color: var(--md-default-fg-color);
+}
+
+.color-atlas .ca-desc .ca-marker {
+  color: transparent;
+  font-size: 0;
+  line-height: 0;
+}
+
+.color-atlas .ca-desc .ca-marker > .md-annotation {
+  color: inherit;
+  font-size: 0.86rem;
+  line-height: normal;
+}
+
+.color-atlas .ca-desc .md-annotation {
+  position: relative;
+  flex: none;
+  margin-top: -0.12rem;
+}
+
+/* Material's annotation tooltip is positioned for prose. Inside a table its
+   offset maths points at the page instead of the row, so anchor it to the
+   marker itself and open it to the left, where there is room. */
+.color-atlas .ca-desc .md-tooltip {
+  top: calc(100% + 0.38rem);
+  right: -0.35rem;
+  left: auto;
+  width: min(20rem, 72vw);
+  max-width: min(20rem, 72vw);
+  border-radius: 0.6rem;
+  box-shadow:
+    0 0 0 1px var(--ca-border),
+    var(--md-shadow-z2);
+}
+
+.color-atlas .ca-desc .md-tooltip::before {
+  position: absolute;
+  top: -0.27rem;
+  right: 0.8rem;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-top: 1px solid var(--ca-border);
+  border-left: 1px solid var(--ca-border);
+  background: var(--md-default-bg-color);
+  content: "";
+  transform: rotate(45deg);
+}
+
+.color-atlas .ca-desc .md-tooltip__inner {
+  padding: 0.85rem 0.95rem;
+}
+
+/* the annotation list must stay in the DOM for Material's JS, but not flash */
+.color-atlas .ca-ann:not(.md-annotation-list) {
+  display: none;
+}
+
+/* annotation tooltip content */
+.color-atlas .ca-ann-head {
+  display: block;
+  margin-bottom: 0.45rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--ca-border);
+}
+
+.color-atlas .ca-ann-head strong {
+  display: block;
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+}
+
+.color-atlas .ca-ann-head span {
+  display: block;
+  margin-top: 0.12rem;
+  color: var(--ca-muted);
+  font-family: var(--ca-mono);
+  font-size: 0.56rem;
+  letter-spacing: 0.04em;
+}
+
+.color-atlas .ca-ann-body {
+  margin: 0;
+  color: var(--md-default-fg-color--light);
+  font-size: 0.72rem;
+  line-height: 1.8;
+}
+
+.color-atlas .ca-ann-note {
+  margin: 0.6rem 0 0;
+  padding: 0.45rem 0.6rem;
+  border-left: 2px solid var(--md-accent-fg-color);
+  background: color-mix(in srgb, var(--md-accent-fg-color) 6%, transparent);
+  color: var(--ca-muted);
+  font-size: 0.66rem;
+  line-height: 1.65;
+}
+
+/* colour swatch — the cell itself is the colour */
+.color-atlas .ca-table td.ca-swatch {
+  padding: 0;
+  background: var(--c);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.07);
+}
+
+[data-md-color-scheme="slate"] .color-atlas .ca-table td.ca-swatch {
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.11);
+}
+
+/* codes */
+.color-atlas .ca-code,
+.color-atlas .ca-hex,
+.color-atlas .ca-rgb-val {
+  display: block;
+  font-family: var(--ca-mono);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.color-atlas .ca-code {
+  color: var(--md-default-fg-color--light);
+  font-size: 0.63rem;
+  letter-spacing: 0.025em;
+}
+
+.color-atlas .ca-hex {
+  color: var(--md-default-fg-color);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.035em;
+}
+
+.color-atlas .ca-rgb-val {
+  margin-top: 0.14rem;
+  color: var(--ca-faint);
+  font-size: 0.58rem;
+  letter-spacing: 0.03em;
+}
+
+/* ---- colophon ------------------------------------------------------------- */
+
+.color-atlas .ca-colophon {
+  margin: 2.6rem 0 0.8rem;
+  padding: 1.05rem 1.15rem;
+  border: 1px solid var(--ca-border);
+  border-radius: 0.65rem;
+  background: color-mix(in srgb, var(--md-default-fg-color) 2.4%, transparent);
+}
+
+.color-atlas .ca-colophon-head {
+  display: flex;
+  gap: 0.65rem;
+  align-items: center;
+  margin-bottom: 0.55rem;
+}
+
+.color-atlas .ca-colophon-head i {
+  display: inline-block;
+  width: 1.5rem;
+  height: 0.18rem;
+  border-radius: 99rem;
+  background: linear-gradient(90deg, #d7003a, #e6b422, #2e7d5b, #1f4e79, #6a4c9c);
+}
+
+.color-atlas .ca-colophon-head span {
+  color: var(--ca-faint);
+  font-family: var(--ca-mono);
+  font-size: 0.56rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
+
+.color-atlas .ca-colophon p {
+  margin: 0.32rem 0;
+  color: var(--ca-muted);
+  font-size: 0.67rem;
+  line-height: 1.8;
+}
+
+.color-atlas .ca-colophon b {
+  margin-right: 0.45em;
+  color: var(--md-default-fg-color);
+  font-weight: 700;
+}
+
+.color-atlas .ca-colophon a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+/* ---- responsive ----------------------------------------------------------- */
+
+@media screen and (max-width: 52em) {
+  .color-atlas .ca-table,
+  .color-atlas .ca-table tbody,
+  .color-atlas .ca-table tr,
+  .color-atlas .ca-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .color-atlas .ca-table thead {
+    display: none;
+  }
+
+  .color-atlas .ca-table {
+    margin-bottom: 1.2rem;
+    font-size: 0.8rem;
+  }
+
+  .color-atlas .ca-table tr {
+    display: grid;
+    grid-template-areas:
+      "swatch swatch"
+      "name name"
+      "desc desc"
+      "cmyk rgb";
+    grid-template-columns: 1fr 1fr;
+    gap: 0.25rem 0.9rem;
+    margin: 0 0 0.75rem;
+    padding: 0.8rem 0.9rem 0.9rem;
+    border: 1px solid var(--ca-border);
+    border-radius: 0.7rem;
+    box-shadow: 0 0.12rem 0.5rem rgba(0, 0, 0, 0.035);
+  }
+
+  [data-md-color-scheme="slate"] .color-atlas .ca-table tr {
+    box-shadow: 0 0.12rem 0.6rem rgba(0, 0, 0, 0.18);
+  }
+
+  .color-atlas .ca-table tbody tr:hover {
+    background: transparent;
+  }
+
+  .color-atlas .ca-table td {
+    height: auto;
+    padding: 0;
+    border-bottom: 0;
+  }
+
+  .color-atlas .ca-table td.ca-swatch {
+    grid-area: swatch;
+    height: 3.3rem;
+    margin-bottom: 0.55rem;
+    border-radius: 0.42rem;
+  }
+
+  .color-atlas .ca-table td.ca-name {
+    grid-area: name;
+  }
+
+  .color-atlas .ca-table td.ca-desc {
+    position: relative;
+    grid-area: desc;
+    margin: 0.2rem 0 0.5rem;
+  }
+
+  .color-atlas .ca-table td.ca-desc .md-annotation {
+    position: static;
+  }
+
+  .color-atlas .ca-table td.ca-desc .md-tooltip {
+    top: calc(100% + 0.35rem);
+    right: auto;
+    left: 0;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .color-atlas .ca-table td.ca-desc .md-tooltip::before {
+    display: none;
+  }
+
+  .color-atlas .ca-table td.ca-cmyk {
+    grid-area: cmyk;
+    padding-top: 0.45rem;
+    border-top: 1px dashed var(--ca-border);
+  }
+
+  .color-atlas .ca-table td.ca-rgb {
+    grid-area: rgb;
+    padding-top: 0.45rem;
+    border-top: 1px dashed var(--ca-border);
+    text-align: right;
+  }
+
+  .color-atlas .ca-table td.ca-cmyk::before,
+  .color-atlas .ca-table td.ca-rgb::before {
+    display: block;
+    margin-bottom: 0.22rem;
+    color: var(--ca-faint);
+    font-family: var(--ca-mono);
+    font-size: 0.5rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+  }
+
+  .color-atlas .ca-table td.ca-cmyk::before { content: "CMYK · PRINT"; }
+  .color-atlas .ca-table td.ca-rgb::before { content: "RGB · SCREEN"; }
+
+  .color-atlas .ca-name-cn {
+    font-size: 0.9rem;
+  }
+
+  .color-atlas .ca-name-jp {
+    font-size: 0.6rem;
+  }
+
+  .color-atlas .ca-sum {
+    font-size: 0.79rem;
+  }
+
+  .color-atlas .ca-code,
+  .color-atlas .ca-hex {
+    font-size: 0.67rem;
+  }
+
+  .color-atlas .ca-rgb-val {
+    font-size: 0.6rem;
+  }
+}
+
+@media screen and (max-width: 40em) {
+  .color-atlas .ca-jump {
+    gap: 0.35rem;
+  }
+
+  .color-atlas .ca-jump a {
+    padding: 0.3rem 0.55rem;
+    font-size: 0.66rem;
+  }
+
+  .color-atlas .ca-jump-label {
+    display: none;
+  }
+
+  .color-atlas .ca-strip {
+    height: 1.7rem;
+    border-radius: 0.42rem;
+  }
+
+  .md-typeset .color-atlas .ca-h3 {
+    margin-top: 2.2rem;
+    font-size: 1.3rem;
+  }
+
+  .color-atlas .ca-lead {
+    font-size: 0.8rem;
+  }
+}
+
+/* ---- print ---------------------------------------------------------------- */
+
+@media print {
+  .color-atlas .ca-jump {
+    display: none;
+  }
+
+  .color-atlas .ca-table tr,
+  .color-atlas .ca-strip {
+    break-inside: avoid;
+  }
+
+  .color-atlas .ca-table td.ca-swatch {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}

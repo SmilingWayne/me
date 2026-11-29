@@ -408,8 +408,6 @@ nav:
           - 🇫🇷黑夜的蝴蝶: Arts/Butterfly_at_night.md
           - 🇫🇷左岸,从人民阵线到冷战作家: Arts/Left_bank.md
           - 🇫🇷艺术引导人生——德拉克洛瓦私人日记: Arts/Delacroix.md
-          - 色彩列传：蓝色: Arts/Blue.md
-          - 色彩列传：绿色: Arts/Green.md
           - 🇯🇵日本髪: Arts/Japan_hairstyle.md
           - 非主流艺术史: Arts/Art_history_unfashioned.md
           - 达达和超现实主义: Arts/Dada_surrealism.md
@@ -418,8 +416,13 @@ nav:
           - 艺术的故事: Arts/Stories_of_art.md
           - 文艺复兴时期的艺术: Arts/Art_renaissance.md
           - 现代主义: Arts/Modernism.md
-      - 西方艺术笔记 I: Arts/Art_western_1.md
-      - 🇪🇺20世纪西方艺术家: Arts/20_century_artists.md
+      - 艺术笔记: 
+          - 西方艺术 I: Arts/Art_western_1.md
+          - 🇪🇺20世纪西方艺术家: Arts/20_century_artists.md
+      - 色彩研究:
+          - 色彩研究 I：色彩基础: Arts/Color_collections_1.md
+          - 🟦 色彩列传：蓝色: Arts/Blue.md
+          - 🟩 色彩列传：绿色: Arts/Green.md
   - 考研:
       - yan/index.md
       - 我的规划: yan/yanPlans.md
@@ -772,7 +775,6 @@ nav:
       - 第三篇｜字体和文本: Website/Step3.md
       - 第四篇｜插件和扩展: Website/Step4.md
       - 番外一｜后续的计划: Website/Appendix1.md
-      - 番外二｜树莓派部署实录: Website/Appendix2.md
 
 site_author: SmilingWayne
 repo_name: SmilingWayne/me
@@ -840,6 +842,10 @@ extra_javascript:
 
 plugins:
   - statistics
+  - macros:
+      module_name: tools/color_macros
+      render_by_default: false
+      on_error_fail: true
   #   - mermaid2:
   #       version: 10.2.0
   #       arguments:

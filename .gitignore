@@ -31,3 +31,4 @@ Temporary Items
 
 # opencode：Skill not included for now
 .opencode/
+*.pyc
