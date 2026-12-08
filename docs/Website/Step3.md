@@ -6,6 +6,8 @@ tags:
 
 # 网站界面美化：文本块｜字体
 
+20261209：该文章后续会优化并重构。
+
 本章会简单介绍一下Mkdocs Materials主题如何适配常用的Markdown语法。在阅读后续内容前，需要确保已经实现了[第一篇：网站搭建](./Step1.md) 中的内容，如果已经实现了[第二篇笔记](./Step2.md)，效果会更好。
 
 ## [Admonitions](https://squidfunk.github.io/mkdocs-material/reference/admonitions/)
