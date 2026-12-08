@@ -1,7 +1,17 @@
 {% extends "base.html" %}
 
+{% block extrahead %}
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+{% endblock %}
 
 {% block content %}
-{% include "partials/content.html" %}
-
+  {% if page.edit_url %}
+    <a href="{{ page.edit_url | replace('edit/', 'commits/') }}" title="页面修改记录" class="md-content__button md-icon">
+      {% include ".icons/material/history.svg" %}
+    </a>
+    <a href="{{ page.edit_url | replace('edit/', 'blob/') }}?plain=1" title="页面源码" class="md-content__button md-icon">
+      {% include ".icons/material/code-tags.svg" %}
+    </a>
+  {% endif %}
+  {{ super() }}
 {% endblock %}

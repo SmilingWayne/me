@@ -1,11 +1,3 @@
-/* :root {
-    --md-text-font: "LXGW"; 
-}
-@font-face {  	
-    font-family: 'LXGW';  	
-    src: url('https://fastly.jsdelivr.net/gh/SmilingWayne/StaticResources@Fonts/fonts/LXGWWenKaiGBScreen.woff') format('woff');
-} */
-
 :root {
     --md-text-font:  "LXGW WenKai Screen", sans-serif; 
     /* --md-code-font:  */
@@ -43,27 +35,3 @@
 .md-typeset th {
     font-size: 16px;
 }
-
-/* 
-@font-face {
-    font-display: auto;
-    font-family: ShouJin;
-    src: url(font/ShouJin.ttf)
-}
-
-
-@font-face {
-    font-display: auto;
-    font-family: XingKai;
-    src: url(font/XingKai.ttf) 
-}
-
-
-
-@font-face {
-    font-display: auto;
-    font-family: FanKai;
-    src: url(font/FanKai.ttf)
-}
-
- */

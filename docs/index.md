@@ -44,12 +44,6 @@ hide:
 
 === "<font size = 6>:fontawesome-solid-book: </font><font size = 6 face = "savoye LET">About The NoteBook</font>"
 
-    💹 Total Pages: {{pages}};
-    
-    🔠 Word Count: {{words}};
-    
-    🤖 Code Lines: {{codes}};
-
     🛩️ Online for: <span id="web-time"></span>;
     
     🦄 Github repo: [Me](https://github.com/SmilingWayne/me). Stars, PRs and Issues are welcome.
