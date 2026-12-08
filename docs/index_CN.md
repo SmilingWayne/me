@@ -49,12 +49,6 @@ hide:
 
 === "<font size = 6>:fontawesome-solid-book: </font><font size = 6>  关于本站  </font>"
 
-    - 💹 网站页面总数：{{pages}} ；
-    
-    - 🔠 总字数：{{words}} ；
-    
-    - 🤖 代码块行数：{{codes}} ；
-
     - 🛩️ 网站运行时间：<span id="web-time"></span> ；
     
     - 🦄 本站Github仓库: [Me](https://github.com/SmilingWayne/me)。如果喜欢，欢迎来 Star 🌟 / PR / issue～

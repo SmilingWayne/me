@@ -1,7 +1,2 @@
-mkdocs-material  
-mkdocs-git-revision-date-localized-plugin  
-mkdocs-git-authors-plugin 
-jieba  
-mkdocs-mermaid2-plugin  
-mkdocs-blogging-plugin
-mkdocs-macros-plugin
+zensical==0.1.5
+PyYAML==6.0.3
