@@ -9,23 +9,20 @@ repo_url = "https://github.com/SmilingWayne/me"
 edit_uri = "edit/main/docs/"
 docs_dir = "docs/"
 extra_css = [
-    "https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.13.18/katex.min.css",
-    "https://cdn.jsdelivr.net/npm/lxgw-wenkai-screen-webfont@1.1.0/lxgwwenkaiscreen.css",
-    "stylesheets/extra.css",
+  "https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.13.18/katex.min.css",
+  "https://cdn.jsdelivr.net/npm/lxgw-wenkai-screen-webfont@1.1.0/lxgwwenkaiscreen.css",
+  "stylesheets/extra.css",
 ]
 extra_javascript = [
-    "https://cdn.jsdelivr.net/npm/katex@0.13.18/dist/katex.min.js",
-    "https://unpkg.com/tablesort@5.3.0/dist/tablesort.min.js",
-    "javascripts/tablesort.js",
-    "javascripts/katex.js",
-    "https://vercount.one/js",
+  "https://cdn.jsdelivr.net/npm/katex@0.13.18/dist/katex.min.js",
+  "https://unpkg.com/tablesort@5.3.0/dist/tablesort.min.js",
+  "javascripts/tablesort.js",
+  "javascripts/katex.js",
+  "https://vercount.one/js",
 ]
 copyright = "Copyright &copy; 2022 - 2025 xiaoxiaoWayne"
 exclude_docs = "/overrides/\n/_data/\n"
-watch = [
-    "tools",
-    "docs/_data",
-]
+watch = ["tools", "docs/_data"]
 
 # Preserve the existing navigation and page URLs.
 nav = [
@@ -190,7 +187,6 @@ nav = [
         { "🇨🇳牡丹亭" = "Plays/Mu_dan_ting.md" },
         { "🇨🇳桃花扇" = "Plays/Tao_hua_shan.md" },
         { "🇨🇳铸剑·哈姆雷特" = "Plays/Swords_hamlet.md" },
-        { "🇬🇧罗密欧与朱丽叶" = "Plays/Romeo_juliet.md" },
       ] },
       { "影视" = [
         { "🇯🇵切腹" = "Plays/Seppuku.md" },
@@ -401,7 +397,7 @@ nav = [
       { "🇲🇱非洲笔记" = "History/Africa.md" },
       { "🇰🇿中亚笔记" = "History/Mid_asia.md" },
       { "🇷🇺苏联笔记" = "History/Soviet_union.md" },
-      { "🇨🇳南北朝笔记" = "Hisotry/North_south_dynasty.md" },
+      { "🇨🇳南北朝笔记" = "History/North_south_dynasty.md" },
       { "🇨🇳十年历史" = "History/Culture_revo.md" },
       { "✝️殉道史" = "History/Martyrdom_history.md" },
       { "📖图书馆史料杂记" = "History/About_libraries.md" },
@@ -429,7 +425,6 @@ nav = [
       { "罗马帝国简史" = "History/Roman_empire_brief_history.md" },
       { "古罗马帝国军事史" = "History/Rome_military_history.md" },
       { "卖淫规制主义与性苦难史" = "History/Prostitute.md" },
-      { "世界史就是经济史" = "History/Econo_history.md" },
       { "西印度毁灭述略" = "History/Destroy_western_india.md" },
       { "断头王后" = "History/Marie_antoinette.md" },
       { "🇺🇸崛起的前夜" = "History/US.md" },
@@ -874,14 +869,14 @@ font = false
 logo = "images/logo.svg"
 favicon = "images/logo.svg"
 features = [
-    "content.tabs.link",
-    "content.code.copy",
-    "navigation.tabs",
-    "search.suggest",
-    "search.highlight",
-    "search.share",
-    "navigation.top",
-    "navigation.indexes",
+  "content.tabs.link",
+  "content.code.copy",
+  "navigation.tabs",
+  "search.suggest",
+  "search.highlight",
+  "search.share",
+  "navigation.top",
+  "navigation.indexes",
 ]
 variant = "modern"
 
@@ -917,10 +912,7 @@ lang = "zh"
 
 [project.plugins.git-authors]
 show_contribution = true
-exclude = [
-    "index.md",
-    "index_CN.md",
-]
+exclude = ["index.md", "index_CN.md"]
 enabled = true
 show_email_address = false
 
@@ -931,9 +923,7 @@ timezone = "Asia/Shanghai"
 locale = "en"
 fallback_to_build_date = false
 enable_creation_date = true
-exclude = [
-    "index.md",
-]
+exclude = ["index.md"]
 enabled = true
 
 [project.markdown_extensions.admonition]
@@ -965,7 +955,7 @@ custom_checkbox = true
 
 [project.markdown_extensions."pymdownx.superfences"]
 custom_fences = [
-    { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
 ]
 
 [project.markdown_extensions."pymdownx.tabbed"]
@@ -991,9 +981,9 @@ permalink = "⚓︎"
 
 [project.extra]
 social = [
-    { icon = "fontawesome/brands/github", link = "https://github.com/SmilingWayne" },
-    { icon = "fontawesome/brands/instagram", link = "https://www.instagram.com/smilingwayne/" },
-    { icon = "fontawesome/solid/paper-plane", link = "mailto:xiaoxiaowayne@163.com" },
+  { icon = "fontawesome/brands/github", link = "https://github.com/SmilingWayne" },
+  { icon = "fontawesome/brands/instagram", link = "https://www.instagram.com/smilingwayne/" },
+  { icon = "fontawesome/solid/paper-plane", link = "mailto:xiaoxiaowayne@163.com" },
 ]
 
 [project.extra.analytics]

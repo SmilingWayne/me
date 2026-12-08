@@ -23,7 +23,7 @@ hide:
         
         💻 偶尔编程 :material-language-python: | :material-language-java:。
 
-        🧩 幼稚的[解谜游戏爱好者](https://github.com/SmilingWayne/puzzlekit)，参考[web-app](https://smilingwayne.github.io/puzzlekit-web/)。
+        🧩 幼稚的[解谜游戏爱好者](https://github.com/SmilingWayne/puzzlekit)，欢迎使用 [web-app](https://smilingwayne.github.io/puzzlekit-web/)。
 
     !!! abstract ""
         🎻 “有柴小协[^1]的日子就是好日子！”
@@ -57,8 +57,9 @@ hide:
 
         最初计划是一个电子读书笔记仓库，后来什么都往里面放：阅读感想、学习笔记、生活思考、碎碎念。现在我更喜欢称其为 ==一只兜住时间的沙漏== 。
 
+        - 2026.12.09  🎉 本站已从 [mkdocs material](https://squidfunk.github.io/mkdocs-material/) 迁移至 [Zensical](https://zensical.org/docs/get-started/)，更现代的界面上新！
         - 2026.03.09  🎉 Claude Code 正在帮我修订、整理和打磨笔记！欢迎它！
-        - 2025.05.20  🎉 新增页面浏览量功能（统计始于 2025.05.20. 00:53:00）
+        - 2025.05.20  🎉 ~~新增页面浏览量功能（统计始于 2025.05.20. 00:53:00）~~
         - 2024.11.27  🎉 加入Tag标记功能。[页面测试中](./Website/tags.md)；
         - 2024.02.27  🎉 本网站总字数首次突破80w字！
         - 2023.12.18  📚 第一次大规模文字内容整合与重编；

@@ -33,7 +33,7 @@ Enjoy yourself!
 - Hosting: [GitHub Pages](https://pages.github.com), published with the official Pages Actions workflow in `.github/workflows/update.yml`.
 - Native features: search, tags, Git authors, Git creation/revision dates, and Python macros. Word counts are omitted in this migration.
 - Images: [PicGo](https://picgo.github.io/PicGo-Doc/) and the existing [image repository](https://github.com/SmilingWayne/picsrepo).
-- Font: [霞鹜文楷屏幕阅读版](https://github.com/lxgw/LxgwWenKai-Screen), loaded from the existing pinned CDN package with Unicode subsets and `font-display: swap`.
+- Font: [霞鹜文楷](https://github.com/lxgw/LxgwWenKai-Screen).
 
 ## Local development
 
@@ -53,15 +53,3 @@ zensical build --clean
 ```
 
 Generated `site/` and `.cache/` directories are ignored by Git. Clone the repository with full Git history so author and date information is available.
-
-## GitHub Pages
-
-In the repository's **Settings → Pages → Build and deployment**, set **Source** to **GitHub Actions** before the first deployment. The workflow retains the existing triggers: pushes to `main` and pull requests targeting `main`. Pull requests build the site; pushes to `main` build and publish through the `github-pages` environment. GitHub provides the deployment bot and deployment URL. No separate deploy token or generated `gh-pages` commits are needed. Deployment artifacts expire after one day; `site/` and `.cache/` are never committed. Existing `gh-pages` history is left untouched.
-
-## Content and custom pages
-
-The existing navigation, page paths, images, analytics, and light/dark palettes are retained with Zensical's `modern` theme. Admonitions (`!!!`), collapsible blocks (`???`), content tabs (`===`), code blocks, Mermaid, tables, footnotes, icons, and math are configured in `zensical.toml`.
-
-`docs/Arts/Color_collections_1.md` retains its dedicated `color-atlas.html` template. Zensical's native macros support calls `tools/color_macros.py`, which reads `docs/_data/color_atlas.yaml`; PyYAML is the only explicit additional dependency. Its stylesheet remains specific to that page. Macros are disabled by default and enabled by the existing `render_macros: true` front matter on the colour page.
-
-The articles under `docs/Website/` describe earlier versions of this site and are preserved as written. The tag index adds only the native `<!-- material/tags -->` rendering directive; article prose is unchanged.
