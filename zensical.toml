@@ -415,6 +415,9 @@ nav = [
       { "🇳🇱荷兰东印度公司笔记" = "History/Netherland_colony.md" },
       { "🇮🇩印度尼西亚笔记" = "History/Indonesia.md" },
     ] },
+    { "博物" = [
+      { "📅历法" = "History/Miscellanea/Calendar.md" },
+    ] },
     { "书" = [
       { "🇫🇷记忆之场" = "History/Field_of_memory.md" },
       { "🇫🇷15至18世纪的物质文明、经济和资本主义" = "History/Mediterranean_15_18C.md" },
